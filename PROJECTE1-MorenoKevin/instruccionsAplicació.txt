@@ -1,0 +1,7 @@
+bbdd KEVIN - XEPDB1
+user kevin
+psw kevin
+
+aplicacio
+user kevin
+psw kevin

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<jdbcDataAdapter class="net.sf.jasperreports.data.jdbc.JdbcDataAdapterImpl">
+  <name>OracleClub</name>
+  <classpath>C:\oracle\sqldeveloper\jdbc\lib\ojdbc11.jar</classpath>
+  <driver>oracle.jdbc.driver.OracleDriver</driver>
+  <username>kevin</username>
+  <password>kevin</password>
+  <url>jdbc:oracle:thin:@localhost:1521/XEPDB1</url>
+  <database></database>
+  <savePassword>true</savePassword>
+  <serverAddress></serverAddress>
+</jdbcDataAdapter>
